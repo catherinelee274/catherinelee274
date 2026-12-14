@@ -1,7 +1,8 @@
 <h2 align="center">👋 Hey! I'm Catherine.</h2>
 <p align="center">
   <a href="https://catherinelee274.github.io/">Website</a> •
-  <a href="https://www.linkedin.com/in/~catherine/">Linkedin</a>
+  <a href="https://www.linkedin.com/in/~catherine/">LinkedIn</a> •
+  <a href="https://x.com/cat_eye_on">X</a>
 </p>
 <!-- ## Skills and technology -->
 
